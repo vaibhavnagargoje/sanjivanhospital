@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Consultants | Sanjeevan Hospital Pune</title>
+    <meta name="description" content="Meet our expert consultants at Sanjeevan Hospital Pune.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        primary: { 50: '#f0fdfa', 100: '#ccfbf1', 500: '#0d9488', 600: '#0f766e', 700: '#0f5f56' },
+                        navy: { 800: '#1e293b', 900: '#0f172a' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.2);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .curve-top {
+            clip-path: ellipse(120% 100% at 50% 100%);
+        }
+
+        .curve-bottom {
+            clip-path: ellipse(120% 100% at 50% 0%);
+        }
+
+        .doctor-card img {
+            transition: transform 0.5s ease;
+        }
+
+        .doctor-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased text-slate-600">
+
+    <!-- TOP BAR -->
+    <div class="bg-navy-900 text-white text-sm py-2 hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex space-x-6">
+                <span><i class="fas fa-map-marker-alt mr-2 text-primary-500"></i> Erandwane, Pune - 411004</span>
+                <span><i class="fas fa-envelope mr-2 text-primary-500"></i> info@sanjeevanhospital.co.in</span>
+            </div>
+            <div class="flex space-x-4">
+                <span><i class="fas fa-clock mr-2 text-primary-500"></i> Open 24 Hours</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="bg-primary-500 text-white p-2 rounded font-bold text-xl">MTES</div>
+                    <div>
+                        <h1 class="text-xl font-bold text-navy-900">Sanjeevan Hospital</h1>
+                        <span class="text-xs text-gray-500 uppercase tracking-widest">A Multi Speciality
+                            Institute</span>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center space-x-8 font-medium text-navy-900">
+                    <a href="index.html" class="hover:text-primary-600 transition">Home</a>
+                    <a href="departments.html" class="hover:text-primary-600 transition">Specialties</a>
+                    <a href="index.html#insurance" class="hover:text-primary-600 transition">TPA & Insurance</a>
+                    <a href="consultants.html" class="text-primary-600 font-semibold">Doctors</a>
+                    <a href="index.html#about" class="hover:text-primary-600 transition">About MTES</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <div class="hidden md:flex flex-col items-end mr-2">
+                        <span class="text-xs text-gray-500">Emergency 24x7</span>
+                        <a href="tel:+912035104200" class="text-red-500 font-bold text-lg"><i
+                                class="fas fa-ambulance mr-1"></i> 020-3510 4200</a>
+                    </div>
+                    <a href="#"
+                        class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg shadow-primary-500/30">Book
+                        Appointment</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative py-20 bg-gradient-to-br from-navy-900 via-slate-800 to-navy-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-primary-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <span
+                class="inline-block bg-primary-500/20 text-primary-400 border border-primary-500/50 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                <i class="fas fa-user-md mr-2"></i> Expert Medical Team
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6">
+                Meet Our <span class="gradient-text">Consultants</span>
+            </h1>
+            <p class="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
+                Highly qualified specialists dedicated to providing exceptional patient care.
+            </p>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none">
+                <path
+                    d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H0Z"
+                    fill="#f8fafc" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- FIND CONSULTANT -->
+    <section class="bg-slate-50 pt-4 pb-12">
+        <div class="container mx-auto px-4">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-slate-100 -mt-16 relative z-20">
+                <div class="flex flex-col md:flex-row gap-4 items-end">
+                    <div class="flex-1 w-full">
+                        <label class="block text-xs font-bold text-slate-400 uppercase mb-2">Filter by
+                            Department</label>
+                        <select id="deptFilter" onchange="scrollToSection(this.value)"
+                            class="w-full bg-slate-50 border border-slate-200 text-slate-700 py-3.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="">Jump to Department</option>
+                            <option value="medicine">Medicine</option>
+                            <option value="surgery">General Surgery</option>
+                            <option value="ortho">Orthopaedics</option>
+                            <option value="gynobs">Gynecology & Obstetrics</option>
+                            <option value="nephrology">Nephrology</option>
+                            <option value="neuro">Neuro / Spine Surgery</option>
+                            <option value="ophthalmology">Ophthalmology</option>
+                            <option value="plastic">Plastic Surgery</option>
+                            <option value="hand">Hand Surgery</option>
+                            <option value="dentistry">Dentistry</option>
+                            <option value="physio">Physiotherapy</option>
+                        </select>
+                    </div>
+                    <div class="flex-1 w-full">
+                        <label class="block text-xs font-bold text-slate-400 uppercase mb-2">Search Doctor</label>
+                        <input type="text" id="searchDoctor" onkeyup="searchDoctors()" placeholder="Type doctor name..."
+                            class="w-full bg-slate-50 border border-slate-200 text-slate-700 py-3.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEDICINE DEPARTMENT -->
+    <section id="medicine" class="py-16 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-red-100 text-red-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-heartbeat"></i> Medicine Department
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Internal Medicine Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-red-100 to-red-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Ravindra Joshi" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Ravindra Joshi</h3>
+                        <p class="text-red-600 text-sm font-medium mb-4">Medicine Specialist</p>
+                        <a href="department-detail.html?dept=general-medicine"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-red-100 to-red-50">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Subhal Dixit" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Subhal Dixit</h3>
+                        <p class="text-red-600 text-sm font-medium mb-4">Medicine Specialist</p>
+                        <a href="department-detail.html?dept=general-medicine"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-red-100 to-red-50">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Bhushan Kinolhkar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Bhushan Kinolhkar</h3>
+                        <p class="text-red-600 text-sm font-medium mb-4">Medicine Specialist</p>
+                        <a href="department-detail.html?dept=general-medicine"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-red-100 to-red-50">
+                        <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Ankush Sarge" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Ankush Sarge</h3>
+                        <p class="text-red-600 text-sm font-medium mb-4">Medicine Specialist</p>
+                        <a href="department-detail.html?dept=general-medicine"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-slate-50 relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="white" />
+        </svg>
+    </div>
+
+    <!-- GENERAL SURGERY -->
+    <section id="surgery" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-hospital"></i> General Surgery Department
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">General Surgery Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-blue-100 to-blue-50">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Sanjay Date" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Sanjay Date</h3>
+                        <p class="text-blue-600 text-sm font-medium mb-4">General Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-blue-100 to-blue-50">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Avinash Vagha" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Avinash Vagha</h3>
+                        <p class="text-blue-600 text-sm font-medium mb-4">General Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-blue-100 to-blue-50">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Revati Bhingare" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Revati Bhingare</h3>
+                        <p class="text-blue-600 text-sm font-medium mb-4">General Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-blue-100 to-blue-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Priyesh Halgaonkar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Priyesh Halgaonkar</h3>
+                        <p class="text-blue-600 text-sm font-medium mb-4">General Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-white relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="#f0fdfa" />
+        </svg>
+    </div>
+
+    <!-- ORTHOPAEDICS -->
+    <section id="ortho" class="py-16 bg-primary-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-cyan-100 text-cyan-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-bone"></i> Orthopaedics Department
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Orthopaedic Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-cyan-100 to-cyan-50">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Sunny Dole" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Sunny Dole</h3>
+                        <p class="text-cyan-600 text-sm font-medium mb-4">Orthopaedic Surgeon</p>
+                        <a href="department-detail.html?dept=orthopedics"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-cyan-100 to-cyan-50">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Shubham Katti" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Shubham Katti</h3>
+                        <p class="text-cyan-600 text-sm font-medium mb-4">Orthopaedic Surgeon</p>
+                        <a href="department-detail.html?dept=orthopedics"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-cyan-100 to-cyan-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Sachin Chaudhary" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Sachin Chaudhary</h3>
+                        <p class="text-cyan-600 text-sm font-medium mb-4">Orthopaedic Surgeon</p>
+                        <a href="department-detail.html?dept=orthopedics"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-cyan-100 to-cyan-50">
+                        <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Prashant Munde" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Prashant Munde</h3>
+                        <p class="text-cyan-600 text-sm font-medium mb-4">Orthopaedic Surgeon</p>
+                        <a href="department-detail.html?dept=orthopedics"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-primary-50 relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="white" />
+        </svg>
+    </div>
+
+    <!-- GYNECOLOGY -->
+    <section id="gynobs" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-baby"></i> Gynecology & Obstetrics
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Gyn & Obs Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-pink-100 to-pink-50">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Dhanashree Kinohlkar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Dhanashree Kinohlkar</h3>
+                        <p class="text-pink-600 text-sm font-medium mb-4">Gynecologist</p>
+                        <a href="department-detail.html?dept=gynecology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-pink-100 to-pink-50">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Vanita Joshi" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Vanita Joshi</h3>
+                        <p class="text-pink-600 text-sm font-medium mb-4">Gynecologist</p>
+                        <a href="department-detail.html?dept=gynecology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-pink-100 to-pink-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Kunal Shinde" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Kunal Shinde</h3>
+                        <p class="text-pink-600 text-sm font-medium mb-4">Obstetrician</p>
+                        <a href="department-detail.html?dept=gynecology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-white relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="#faf5ff" />
+        </svg>
+    </div>
+
+    <!-- NEPHROLOGY -->
+    <section id="nephrology" class="py-16 bg-purple-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-purple-100 text-purple-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-procedures"></i> Nephrology Department
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Nephrology Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-purple-100 to-purple-50">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Sunil Jawale" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Sunil Jawale</h3>
+                        <p class="text-purple-600 text-sm font-medium mb-4">Nephrologist</p>
+                        <a href="department-detail.html?dept=nephrology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-purple-100 to-purple-50">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Nikhil Rathi" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Nikhil Rathi</h3>
+                        <p class="text-purple-600 text-sm font-medium mb-4">Nephrologist</p>
+                        <a href="department-detail.html?dept=nephrology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-purple-100 to-purple-50">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Pallavi Dhawade" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Pallavi Dhawade</h3>
+                        <p class="text-purple-600 text-sm font-medium mb-4">Nephrologist</p>
+                        <a href="department-detail.html?dept=nephrology"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-purple-50 relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="white" />
+        </svg>
+    </div>
+
+    <!-- NEURO/SPINE -->
+    <section id="neuro" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-indigo-100 text-indigo-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-brain"></i> Neuro / Spine Surgery
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Neuro & Spine Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-indigo-100 to-indigo-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Nikhil Talati" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Nikhil Talati</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-4">Neurosurgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-indigo-100 to-indigo-50">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Roshan Shah" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Roshan Shah</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-4">Spine Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-indigo-100 to-indigo-50">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Chetan Kothari" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Chetan Kothari</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-4">Spine Surgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div
+                    class="doctor-card bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-indigo-100 to-indigo-50">
+                        <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Anup Purandare" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Anup Purandare</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-4">Neurosurgeon</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curve Divider -->
+    <div class="h-20 bg-white relative">
+        <svg class="absolute bottom-0 w-full" viewBox="0 0 1440 80" fill="none">
+            <path d="M0 80C360 20 720 0 1080 20C1260 30 1380 50 1440 80V80H0Z" fill="#ecfdf5" />
+        </svg>
+    </div>
+
+    <!-- OPHTHALMOLOGY -->
+    <section id="ophthalmology" class="py-16 bg-emerald-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span
+                    class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-600 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    <i class="fas fa-eye"></i> Ophthalmology Department
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Eye Care Specialists</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-emerald-100 to-emerald-50">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Minal Dixit" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Minal Dixit</h3>
+                        <p class="text-emerald-600 text-sm font-medium mb-4">Ophthalmologist</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-emerald-100 to-emerald-50">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Mihir Paranjpe" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Mihir Paranjpe</h3>
+                        <p class="text-emerald-600 text-sm font-medium mb-4">Ophthalmologist</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-emerald-100 to-emerald-50">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Komal Swawarkar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Komal Swawarkar</h3>
+                        <p class="text-emerald-600 text-sm font-medium mb-4">Ophthalmologist</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card bg-white rounded-3xl shadow-lg overflow-hidden hover-lift text-center">
+                    <div class="h-56 overflow-hidden bg-gradient-to-br from-emerald-100 to-emerald-50">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face"
+                            alt="Dr Sachin Athaley" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Dr Sachin Athaley</h3>
+                        <p class="text-emerald-600 text-sm font-medium mb-4">Ophthalmologist</p>
+                        <a href="department-detail.html"
+                            class="block w-full py-2.5 mb-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-medium transition"><i
+                                class="fas fa-eye mr-2"></i>View Details</a>
+                        <a href="#"
+                            class="block w-full py-2.5 bg-primary-500 hover:bg-primary-600 text-white rounded-xl font-medium transition"><i
+                                class="fas fa-calendar-check mr-2"></i>Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-r from-primary-600 to-primary-700">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Need Help Finding a Doctor?</h2>
+            <p class="text-primary-100 mb-8 max-w-xl mx-auto">Call us and our staff will help you find the right
+                specialist.</p>
+            <a href="tel:+912035104200"
+                class="inline-flex items-center bg-white text-primary-600 px-8 py-4 rounded-full font-bold text-lg shadow-xl hover:bg-primary-50 transition">
+                <i class="fas fa-phone-alt mr-2"></i> 020-3510 4200
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-900 text-slate-400 pt-16 pb-8">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center text-white font-bold text-xl">
+                            S</div>
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Sanjeevan Hospital</h2>
+                            <p class="text-xs text-primary-400">A Multi Speciality Institute</p>
+                        </div>
+                    </div>
+                    <p class="text-sm mb-6">Managed by MTES. Trusted healthcare in Pune.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="departments.html" class="hover:text-primary-400 transition">Departments</a></li>
+                        <li><a href="consultants.html" class="hover:text-primary-400 transition">Consultants</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-6">Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><i class="fas fa-phone-alt text-primary-500 mr-2"></i> +91 20-3510 4200</li>
+                        <li><i class="fas fa-envelope text-primary-500 mr-2"></i> info@sanjeevanhospital.co.in</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-6">Address</h3>
+                    <p class="text-sm">Off Karve Road, Erandwane, Pune - 411004</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-700 pt-8 text-center text-xs">
+                <p>&copy; 2025 MTES Sanjeevan Hospital. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            if (sectionId) {
+                document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+        function searchDoctors() {
+            const search = document.getElementById('searchDoctor').value.toLowerCase();
+            document.querySelectorAll('.doctor-card').forEach(card => {
+                const name = card.querySelector('h3').textContent.toLowerCase();
+                card.style.display = name.includes(search) ? 'block' : 'none';
+            });
+        }
+    </script>
+</body>
+
+</html>

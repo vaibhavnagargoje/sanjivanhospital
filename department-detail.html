@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Details | Sanjeevan Hospital</title>
+    <meta name="description"
+        content="Expert medical care at Sanjeevan Hospital - Learn about our specialized departments, expert doctors, and frequently asked questions.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        primary: { 50: '#f0fdfa', 100: '#ccfbf1', 500: '#0d9488', 600: '#0f766e', 700: '#0f5f56' },
+                        navy: { 800: '#1e293b', 900: '#0f172a' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-dotted {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#94a3b8 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .faq-content.active {
+            max-height: 500px;
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-icon.active {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased text-slate-600">
+
+    <!-- TOP UTILITY BAR -->
+    <div class="bg-navy-900 text-white text-sm py-2 hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex space-x-6">
+                <span><i class="fas fa-map-marker-alt mr-2 text-primary-500"></i> Erandwane, Pune - 411004</span>
+                <span><i class="fas fa-envelope mr-2 text-primary-500"></i> info@sanjeevanhospital.co.in</span>
+            </div>
+            <div class="flex space-x-4">
+                <span><i class="fas fa-clock mr-2 text-primary-500"></i> Open 24 Hours (Emergency)</span>
+                <a href="#" class="hover:text-primary-400 transition">Patient Guide</a>
+                <a href="#" class="hover:text-primary-400 transition">Careers</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="bg-primary-500 text-white p-2 rounded font-bold text-xl">MTES</div>
+                    <div>
+                        <h1 class="text-xl font-bold text-navy-900 leading-tight">Sanjeevan Hospital</h1>
+                        <span class="text-xs text-gray-500 uppercase tracking-widest">A Multi Speciality
+                            Institute</span>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center space-x-8 font-medium text-navy-900">
+                    <a href="index.html" class="hover:text-primary-600 transition">Home</a>
+                    <a href="departments.html" class="text-primary-600 font-semibold">Specialties</a>
+                    <a href="index.html#insurance" class="hover:text-primary-600 transition">TPA & Insurance</a>
+                    <a href="index.html#doctors" class="hover:text-primary-600 transition">Doctors</a>
+                    <a href="index.html#about" class="hover:text-primary-600 transition">About MTES</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <div class="hidden md:flex flex-col items-end mr-2">
+                        <span class="text-xs text-gray-500">Emergency 24x7</span>
+                        <a href="tel:+912035104200" class="text-red-500 font-bold text-lg"><i
+                                class="fas fa-ambulance mr-1"></i> 020-3510 4200</a>
+                    </div>
+                    <a href="#"
+                        class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg shadow-primary-500/30">Book
+                        Appointment</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative py-24 bg-gradient-to-br from-navy-900 via-slate-800 to-navy-900 overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-primary-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <nav class="flex items-center gap-2 text-sm text-slate-400 mb-6">
+                <a href="index.html" class="hover:text-primary-400 transition">Home</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <a href="departments.html" class="hover:text-primary-400 transition">Specialties</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <span class="text-primary-400" id="breadcrumb-dept">Orthopedics</span>
+            </nav>
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <div class="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-600 text-white rounded-3xl flex items-center justify-center mb-8 text-5xl shadow-2xl shadow-blue-500/30"
+                        id="hero-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight"
+                        id="hero-title">
+                        Orthopedics & <span class="gradient-text">Joint Care</span>
+                    </h1>
+                    <p class="text-xl text-slate-300 mb-8 leading-relaxed" id="hero-desc">
+                        World-class bone and joint care with advanced surgical techniques, experienced specialists, and
+                        personalized treatment plans for faster recovery.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#"
+                            class="bg-primary-500 hover:bg-primary-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl transition"><i
+                                class="fas fa-calendar-check mr-2"></i> Book Consultation</a>
+                        <a href="tel:+912035104200"
+                            class="bg-white/10 hover:bg-white/20 border border-white/30 backdrop-blur text-white px-8 py-4 rounded-full font-bold text-lg transition"><i
+                                class="fas fa-phone-alt mr-2"></i> Call Now</a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=800&auto=format&fit=crop"
+                            alt="Department" class="rounded-3xl shadow-2xl w-full">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-14 h-14 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-2xl">
+                                    <i class="fas fa-user-md"></i></div>
+                                <div>
+                                    <div class="text-3xl font-extrabold text-navy-900">5+</div>
+                                    <div class="text-sm text-slate-500 font-medium">Expert Doctors</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT DEPARTMENT -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <span
+                    class="text-primary-600 font-bold uppercase tracking-wider text-sm bg-primary-50 px-4 py-2 rounded-full">About
+                    The Department</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-6 mb-6">Comprehensive Care for Bone &
+                    Joint Health</h2>
+                <p class="text-lg text-slate-600 leading-relaxed">Our Orthopedics department offers cutting-edge
+                    treatment for all musculoskeletal conditions. From joint replacements to sports injuries, our team
+                    delivers personalized care using the latest techniques and technology.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-gradient-to-br from-blue-50 to-cyan-50 p-8 rounded-2xl border border-blue-100 hover-lift">
+                    <div
+                        class="w-16 h-16 bg-blue-500 text-white rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-500/30">
+                        <i class="fas fa-bone"></i></div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Joint Replacement</h3>
+                    <p class="text-slate-600">Total hip and knee replacements using minimally invasive techniques for
+                        faster recovery.</p>
+                </div>
+                <div
+                    class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl border border-purple-100 hover-lift">
+                    <div
+                        class="w-16 h-16 bg-purple-500 text-white rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-lg shadow-purple-500/30">
+                        <i class="fas fa-running"></i></div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Sports Medicine</h3>
+                    <p class="text-slate-600">Specialized care for athletic injuries including ACL reconstruction and
+                        arthroscopy.</p>
+                </div>
+                <div
+                    class="bg-gradient-to-br from-amber-50 to-orange-50 p-8 rounded-2xl border border-amber-100 hover-lift">
+                    <div
+                        class="w-16 h-16 bg-amber-500 text-white rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-lg shadow-amber-500/30">
+                        <i class="fas fa-x-ray"></i></div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Spine Surgery</h3>
+                    <p class="text-slate-600">Advanced spine procedures for disc problems, scoliosis, and spinal
+                        injuries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="py-20 bg-dotted" id="team">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <span
+                    class="text-primary-600 font-bold uppercase tracking-wider text-sm bg-primary-50 px-4 py-2 rounded-full">Our
+                    Team</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-6 mb-4">Meet Our Expert Doctors</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Highly qualified specialists with years of experience in
+                    advanced orthopedic care.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Doctor 1 -->
+                <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover-lift group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=600&auto=format&fit=crop"
+                            alt="Dr. Deshpande"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-bold text-white">Dr. Rajesh Deshpande</h3>
+                            <p class="text-primary-400 text-sm font-medium">MS Orthopedics, Fellowship Joint Replacement
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm mb-4">25+ years of experience in joint replacement surgery and
+                            trauma care.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-blue-50 text-blue-600 text-xs font-semibold rounded-full">Joint
+                                    Replacement</span>
+                            </div>
+                            <a href="#" class="text-primary-600 font-semibold text-sm hover:text-primary-700">Book <i
+                                    class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Doctor 2 -->
+                <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover-lift group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=600&auto=format&fit=crop"
+                            alt="Dr. Patil"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-bold text-white">Dr. Sanjay Patil</h3>
+                            <p class="text-primary-400 text-sm font-medium">MS Orthopedics, Sports Medicine Specialist
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm mb-4">Expert in arthroscopy and sports injury management with
+                            18+ years experience.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-purple-50 text-purple-600 text-xs font-semibold rounded-full">Sports
+                                    Medicine</span>
+                            </div>
+                            <a href="#" class="text-primary-600 font-semibold text-sm hover:text-primary-700">Book <i
+                                    class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Doctor 3 -->
+                <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover-lift group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=600&auto=format&fit=crop"
+                            alt="Dr. Kulkarni"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-bold text-white">Dr. Amit Kulkarni</h3>
+                            <p class="text-primary-400 text-sm font-medium">MS Orthopedics, Spine Surgery Fellowship</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm mb-4">Specialized in minimally invasive spine surgery with 15+
+                            years experience.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-amber-50 text-amber-600 text-xs font-semibold rounded-full">Spine
+                                    Surgery</span>
+                            </div>
+                            <a href="#" class="text-primary-600 font-semibold text-sm hover:text-primary-700">Book <i
+                                    class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-20 bg-white" id="faq">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <span
+                        class="text-primary-600 font-bold uppercase tracking-wider text-sm bg-primary-50 px-4 py-2 rounded-full">FAQs</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-6 mb-4">Frequently Asked Questions
+                    </h2>
+                    <p class="text-slate-500">Find answers to common questions about our orthopedic services.</p>
+                </div>
+                <div class="space-y-4" id="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                        <button class="faq-question w-full flex items-center justify-between p-6 text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-navy-900">What conditions does the Orthopedics
+                                department treat?</span>
+                            <i class="fas fa-chevron-down faq-icon text-primary-500"></i>
+                        </button>
+                        <div class="faq-content px-6 pb-6">
+                            <p class="text-slate-600 leading-relaxed">We treat a wide range of conditions including
+                                arthritis, fractures, sports injuries, back pain, joint disorders, bone tumors, and
+                                congenital deformities. Our team specializes in both surgical and non-surgical
+                                treatments.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                        <button class="faq-question w-full flex items-center justify-between p-6 text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-navy-900">How long is the recovery after joint
+                                replacement surgery?</span>
+                            <i class="fas fa-chevron-down faq-icon text-primary-500"></i>
+                        </button>
+                        <div class="faq-content px-6 pb-6">
+                            <p class="text-slate-600 leading-relaxed">Recovery varies by patient, but most can walk with
+                                support within 1-2 days after surgery. Full recovery typically takes 3-6 months with
+                                proper physiotherapy. Our team provides comprehensive post-operative care and
+                                rehabilitation.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                        <button class="faq-question w-full flex items-center justify-between p-6 text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-navy-900">Is joint replacement surgery covered by
+                                insurance?</span>
+                            <i class="fas fa-chevron-down faq-icon text-primary-500"></i>
+                        </button>
+                        <div class="faq-content px-6 pb-6">
+                            <p class="text-slate-600 leading-relaxed">Yes, joint replacement surgery is covered by most
+                                health insurance policies. We have tie-ups with all major TPA and insurance providers
+                                for cashless treatment. Visit our TPA desk for assistance.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                        <button class="faq-question w-full flex items-center justify-between p-6 text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-navy-900">What should I bring for my first
+                                consultation?</span>
+                            <i class="fas fa-chevron-down faq-icon text-primary-500"></i>
+                        </button>
+                        <div class="faq-content px-6 pb-6">
+                            <p class="text-slate-600 leading-relaxed">Please bring all previous medical records, X-rays,
+                                MRI/CT scan reports, current medications list, and your insurance card. Wearing
+                                comfortable, loose clothing is recommended for physical examination.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 5 -->
+                    <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                        <button class="faq-question w-full flex items-center justify-between p-6 text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-navy-900">Do you offer second opinion
+                                consultations?</span>
+                            <i class="fas fa-chevron-down faq-icon text-primary-500"></i>
+                        </button>
+                        <div class="faq-content px-6 pb-6">
+                            <p class="text-slate-600 leading-relaxed">Yes, we welcome patients seeking second opinions.
+                                Our experienced orthopedic surgeons will review your case thoroughly and provide honest,
+                                comprehensive recommendations for your condition.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-20 bg-gradient-to-r from-primary-600 to-primary-700 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-40 h-40 bg-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-60 h-60 bg-white rounded-full translate-x-1/2 translate-y-1/2">
+            </div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Ready to Get Expert Care?</h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">Book a consultation with our specialists today
+                and take the first step towards better health.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+912035104200"
+                    class="bg-white text-primary-600 hover:bg-primary-50 px-8 py-4 rounded-full font-bold text-lg shadow-xl transition"><i
+                        class="fas fa-phone-alt mr-2"></i> Call: 020-3510 4200</a>
+                <a href="#"
+                    class="bg-transparent border-2 border-white text-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg transition"><i
+                        class="fas fa-calendar-check mr-2"></i> Book Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-900 text-slate-400 pt-16 pb-8">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center text-white font-bold text-xl">
+                            S</div>
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Sanjeevan Hospital</h2>
+                            <p class="text-xs text-primary-400 font-medium">A Multi Speciality Institute</p>
+                        </div>
+                    </div>
+                    <p class="mb-6 text-sm leading-relaxed">Managed by Maharashtra Technical Education Society. A
+                        trusted healthcare provider in Pune.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="bg-slate-800 w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary-600 transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="bg-slate-800 w-10 h-10 flex items-center justify-center rounded-full hover:bg-pink-600 transition"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"
+                            class="bg-slate-800 w-10 h-10 flex items-center justify-center rounded-full hover:bg-red-600 transition"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Find a Doctor</a></li>
+                        <li><a href="#" class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Book Appointment</a></li>
+                        <li><a href="#" class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> TPA & Insurance</a></li>
+                        <li><a href="#" class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Patient Rights</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6">Departments</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="department-detail.html?dept=orthopedics"
+                                class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Orthopedics</a></li>
+                        <li><a href="department-detail.html?dept=gynecology"
+                                class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Gynecology</a></li>
+                        <li><a href="department-detail.html?dept=nephrology"
+                                class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> Nephrology</a></li>
+                        <li><a href="department-detail.html?dept=general-medicine"
+                                class="hover:text-primary-400 transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-primary-500"></i> General Medicine</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6">Contact Us</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex gap-3"><i
+                                class="fas fa-map-marker-alt mt-1 text-primary-500"></i><span>Sanjeevan Hospital, Off
+                                Karve Road, Erandwane, Pune - 411004.</span></li>
+                        <li class="flex gap-3"><i class="fas fa-phone-alt mt-1 text-primary-500"></i><span>+91 20-3510
+                                4200 / 01</span></li>
+                        <li class="flex gap-3"><i
+                                class="fas fa-envelope mt-1 text-primary-500"></i><span>info@sanjeevanhospital.co.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-700 pt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2025 MTES Sanjeevan Hospital. All Rights Reserved.</p>
+                <p class="mt-2 md:mt-0">Designed with <i class="fas fa-heart text-red-500"></i> for Better Healthcare.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FAQ Toggle Script -->
+    <script>
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            const content = item.querySelector('.faq-content');
+            const icon = button.querySelector('.faq-icon');
+
+            // Close all other FAQs
+            document.querySelectorAll('.faq-content.active').forEach(el => {
+                if (el !== content) {
+                    el.classList.remove('active');
+                    el.parentElement.querySelector('.faq-icon').classList.remove('active');
+                }
+            });
+
+            // Toggle current FAQ
+            content.classList.toggle('active');
+            icon.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
